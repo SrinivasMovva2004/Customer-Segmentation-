@@ -1,0 +1,42 @@
+--- Cluster Analysis Report ---
+
+Cluster 0:
+  - Average Age: 61.4
+  - Average Income: $67,079.43
+  - Average Spent: $1,013.41
+  - Average Purchases: 20.7
+  - Average Recency: 51.9 days
+  - Average Children: 0.7
+
+Cluster 1:
+  - Average Age: 54.4
+  - Average Income: $79,463.83
+  - Average Spent: $1,579.06
+  - Average Purchases: 20.9
+  - Average Recency: 43.3 days
+  - Average Children: 0.2
+
+Cluster 2:
+  - Average Age: 53.4
+  - Average Income: $35,681.39
+  - Average Spent: $141.23
+  - Average Purchases: 9.3
+  - Average Recency: 47.6 days
+  - Average Children: 1.3
+
+Cluster 3:
+  - Average Age: 60.5
+  - Average Income: $67,904.83
+  - Average Spent: $1,007.73
+  - Average Purchases: 21.2
+  - Average Recency: 50.4 days
+  - Average Children: 0.7
+
+Cluster 4:
+  - Average Age: 55.1
+  - Average Income: $35,845.28
+  - Average Spent: $146.47
+  - Average Purchases: 9.2
+  - Average Recency: 48.7 days
+  - Average Children: 1.3
+
