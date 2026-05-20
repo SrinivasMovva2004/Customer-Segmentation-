@@ -159,6 +159,13 @@ customer-segmentation/
 ## 📋 Output
 
 After running the notebook, a `cluster_analysis_report.txt` is automatically generated with a summary of each cluster's average Age, Income, Spent, Total Purchases, Recency, and Children count.
+---
+
+## 👨‍💻 Author
+
+**Srinivas Movva**
+
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white)](https://github.com/SrinivasMovva2004)
 
 ---
 
@@ -171,3 +178,12 @@ Pull requests are welcome. For major changes, please open an issue first to disc
 ## 📄 License
 
 This project is open source and available under the [MIT License](LICENSE).
+---
+
+<div align="center">
+
+**⭐ If this project helped you, please consider giving it a star!**
+
+*Built with ❤️ using Python and Scikit-learn*
+
+</div>
